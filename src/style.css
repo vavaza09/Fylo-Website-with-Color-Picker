@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Raleway', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-cyan-400 to-blue-400 text-white font-bold py-3 px-10 rounded-full hover:opacity-80 transition-opacity cursor-pointer;
+  }
+
+  .nav-link {
+    @apply hover:text-cyan-400 transition-colors duration-200 cursor-pointer;
+  }
+
+  .faq-item {
+    @apply border-b border-gray-300 py-5 cursor-pointer select-none;
+  }
+
+  .testimonial-card {
+    @apply rounded-lg p-8 shadow-xl;
+  }
+}
